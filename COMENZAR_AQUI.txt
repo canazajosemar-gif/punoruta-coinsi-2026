@@ -1,0 +1,27 @@
+PUNORUTA 3.0 - CONCURSO COINSI 2026
+===================================
+
+OPCION 1 - VER DEMOSTRACION SIN INSTALAR REACT
+1. Instala Node.js (LTS) si no lo tienes: https://nodejs.org/
+2. Haz doble clic en ABRIR_MAPA_DE_CALLES.bat
+3. En Chrome, presiona 'Mapa de calles'. Debes tener internet.
+4. Si el servicio no responde, usa 'Esquema sin internet'.
+
+OPCION 2 - ABRIR PROYECTO REACT EN VISUAL STUDIO CODE
+1. Abre la carpeta donde esta package.json.
+2. En Terminal > Nueva terminal escribe: npm install
+3. Escribe: npm run dev
+4. Abre la URL que muestre Vite (normalmente http://localhost:5173/).
+5. Para comprobar: npm test y npm run build.
+
+NOTAS IMPORTANTES:
+- Las 13 provincias y los 110 distritos estan representados.
+- Las vias de OSRM muestran geometria de carreteras para vehiculos.
+- NO son rutas autorizadas de bus ni servicios activos confirmados.
+- Precios del algoritmo = SIMULADOS (para comparar).
+- Algunos precios de una noticia estan diferenciados como referencias 21/09/2026.
+- El mapa de calles requiere conexion a internet y servicios externos de demostracion.
+- El archivo DOCUMENTACION_IA.md debe completarse con TODOS los prompts reales.
+- Solo sube codigo desarrollado realmente durante la competencia.
+
+LEE TAMBIEN: GUIA_PASO_A_PASO.md
